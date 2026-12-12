@@ -1,0 +1,29 @@
+{
+  "dataset_name": "IBM Synthetic AML Dataset (Dataset A - 45M Transactions, Feb 2021)",
+  "dataset_source_note": "Provided by user at /Users/ashu/Downloads/AML-data-public/Dataset_A-45M_Transactions (Feb 2021)/trans_3000p2_list.txt.bz2 as an explicit alternative to the Kaggle IEEE-CIS Fraud Detection dataset.",
+  "total_transactions": 45406931,
+  "genuine_transactions": 45351508,
+  "laundering_transactions": 55423,
+  "laundering_rate_pct": 0.12205845843226006,
+  "timestamp_min": "2019/01/01 00:00",
+  "timestamp_max": "2019/01/31 23:59",
+  "num_days": 31,
+  "duplicate_rows_detected": 10,
+  "cross_currency_pct": 1.359056836499256,
+  "same_bank_pct": 25.18430281051146,
+  "self_account_pct": 25.06172240533059,
+  "missing_counts": {
+    "Timestamp": 0,
+    "From Bank": 0,
+    "From Account": 0,
+    "To Bank": 0,
+    "To Account": 0,
+    "Amount Received": 2912,
+    "Receiving Currency": 0,
+    "Amount Paid": 513,
+    "Payment Currency": 0,
+    "Payment Format": 0,
+    "Is Laundering": 0
+  },
+  "etl_seconds": 200.5
+}

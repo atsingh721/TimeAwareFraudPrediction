@@ -1,0 +1,57 @@
+{
+  "predicted_probability": 0.9988144636154175,
+  "actual_label": 1,
+  "base_value": 0.12344067543745041,
+  "top_contributions": [
+    {
+      "feature": "log_from_acct_prior_tx",
+      "feature_value": 10.097820281982422,
+      "shap_value": 5.1878743171691895
+    },
+    {
+      "feature": "from_acct_prior_avg_amt_log",
+      "feature_value": 0.09488800913095474,
+      "shap_value": 0.9510232210159302
+    },
+    {
+      "feature": "log_from_acct_secs_since_last",
+      "feature_value": 0.0,
+      "shap_value": 0.7782625555992126
+    },
+    {
+      "feature": "Payment Format_ACH",
+      "feature_value": 0.0,
+      "shap_value": -0.5986875891685486
+    },
+    {
+      "feature": "log_from_bank_prior_tx",
+      "feature_value": 10.273187637329102,
+      "shap_value": 0.29020413756370544
+    },
+    {
+      "feature": "Payment Format_Cheque",
+      "feature_value": 1.0,
+      "shap_value": -0.19481229782104492
+    },
+    {
+      "feature": "log_amount_received",
+      "feature_value": 0.08965787291526794,
+      "shap_value": 0.14426761865615845
+    },
+    {
+      "feature": "day_of_week",
+      "feature_value": 0.0,
+      "shap_value": -0.10496991872787476
+    },
+    {
+      "feature": "log_amount_paid",
+      "feature_value": 0.08965787291526794,
+      "shap_value": 0.10405229032039642
+    },
+    {
+      "feature": "hour_sin",
+      "feature_value": 0.9659258127212524,
+      "shap_value": 0.0906490683555603
+    }
+  ]
+}

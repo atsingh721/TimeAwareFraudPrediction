@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets (NEVER commit IEEE-CIS dataset files)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+!outputs/metrics/*.csv
+!app/assets/*.csv
+*.parquet
+*.zip
+*.bz2
+*.tar.gz
+
+# Large / local model binaries (uncomment or track compact deployment artifacts explicitly)
+models/*.pkl
+models/*.h5
+models/*.onnx
+
+# Credentials and secrets (NEVER commit)
+.env
+.env.*
+.kaggle/
+kaggle.json
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.log

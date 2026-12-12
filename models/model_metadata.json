@@ -1,0 +1,114 @@
+{
+  "dataset_name": "IBM Synthetic AML Dataset (Dataset A - 45M Transactions, Feb 2021)",
+  "training_timestamp_utc": "2026-12-12T13:27:34.703463+00:00",
+  "train_end_day": "2019-01-21",
+  "val_end_day": "2019-01-26",
+  "train_rows": 2574989,
+  "val_rows": 320037,
+  "test_rows": 1645668,
+  "best_chronological_model": "XGBoost",
+  "best_chronological_threshold": 0.9704762101173401,
+  "best_xgb_params": {
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "n_estimators": 220
+  },
+  "xgb_timeseries_cv": [
+    {
+      "max_depth": 4,
+      "learning_rate": 0.08,
+      "n_estimators": 150,
+      "mean_cv_pr_auc": 0.33129049594971166
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.08,
+      "n_estimators": 180,
+      "mean_cv_pr_auc": 0.3562660370843295
+    },
+    {
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "n_estimators": 220,
+      "mean_cv_pr_auc": 0.35750473910329594
+    }
+  ],
+  "interactive_schema_columns": [
+    "Amount Paid",
+    "Amount Received",
+    "Payment Currency",
+    "Receiving Currency",
+    "Payment Format",
+    "hour",
+    "day_of_week",
+    "is_same_bank",
+    "is_self_account"
+  ],
+  "interactive_threshold": 0.8984209895133972,
+  "interactive_val_metrics": {
+    "total_count": 320037,
+    "positive_count": 801,
+    "positive_rate_pct": 0.2502835609632636,
+    "threshold": 0.8984209895133972,
+    "accuracy": 0.9936413602177249,
+    "precision": 0.08367071524966262,
+    "recall": 0.15480649188514356,
+    "f1": 0.10862899693385895,
+    "roc_auc": 0.880413981201592,
+    "pr_auc": 0.03513071470581407,
+    "tn": 317878,
+    "fp": 1358,
+    "fn": 677,
+    "tp": 124,
+    "fpr": 0.004253906201055019,
+    "fnr": 0.8451935081148564
+  },
+  "interactive_test_metrics": {
+    "total_count": 1645668,
+    "positive_count": 992,
+    "positive_rate_pct": 0.06027947313795979,
+    "threshold": 0.8984209895133972,
+    "accuracy": 0.9941707561914068,
+    "precision": 0.022855874847442583,
+    "recall": 0.20766129032258066,
+    "f1": 0.04117941029485257,
+    "roc_auc": 0.9552467597623306,
+    "pr_auc": 0.014887491432962596,
+    "tn": 1635869,
+    "fp": 8807,
+    "fn": 786,
+    "tp": 206,
+    "fpr": 0.005354854086762378,
+    "fnr": 0.7923387096774194
+  },
+  "enhanced_numeric_features": [
+    "log_amount_paid",
+    "log_amount_received",
+    "log_amount_diff",
+    "amount_ratio",
+    "amount_received_missing",
+    "amount_paid_missing",
+    "is_cross_currency",
+    "is_same_bank",
+    "is_self_account",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week",
+    "is_weekend",
+    "log_from_acct_prior_tx",
+    "from_acct_prior_avg_amt_log",
+    "from_acct_amt_vs_prior_avg",
+    "has_prior_from_tx",
+    "log_from_acct_secs_since_last",
+    "log_to_acct_prior_tx",
+    "to_acct_prior_avg_amt_log",
+    "log_from_bank_prior_tx",
+    "log_to_bank_prior_tx"
+  ],
+  "enhanced_categorical_features": [
+    "Payment Format",
+    "Payment Currency",
+    "Receiving Currency"
+  ],
+  "total_training_pipeline_seconds": 381.96
+}

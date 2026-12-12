@@ -1,0 +1,12 @@
+column,missing_count,missing_pct
+Timestamp,0,0.0
+From Bank,0,0.0
+From Account,0,0.0
+To Bank,0,0.0
+To Account,0,0.0
+Amount Received,2912,0.00641311785639069
+Receiving Currency,0,0.0
+Amount Paid,513,0.0011297834685193766
+Payment Currency,0,0.0
+Payment Format,0,0.0
+Is Laundering,0,0.0
